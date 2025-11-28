@@ -8,5 +8,8 @@
   "types": "index.d.ts",
   "license": "GPL-3.0",
   "author": "Platform",
-  "generators": "./generators.json"
+  "generators": "./generators.json",
+  "publishConfig": {
+    "registry": "http://localhost:4873"
+  }
 }

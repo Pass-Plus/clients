@@ -32,5 +32,8 @@
     "@bitwarden/node/services/node-crypto-function.service": "dist/libs/node/src/services/node-crypto-function.service",
     "@bitwarden/storage-core": "dist/libs/storage-core/src",
     "@bitwarden/logging": "dist/libs/logging/src"
+  },
+  "publishConfig": {
+    "registry": "http://localhost:4873"
   }
 }

@@ -25,5 +25,8 @@
         "aarch64-pc-windows-msvc"
       ]
     }
+  },
+  "publishConfig": {
+    "registry": "http://localhost:4873"
   }
 }

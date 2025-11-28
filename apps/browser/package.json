@@ -59,5 +59,8 @@
     "test:watch": "jest --watch",
     "test:watch:all": "jest --watchAll",
     "test:clearCache": "jest --clear-cache"
+  },
+  "publishConfig": {
+    "registry": "http://localhost:4873"
   }
 }

@@ -71,5 +71,8 @@
     "test": "jest",
     "test:watch": "jest --watch",
     "test:watch:all": "jest --watchAll"
+  },
+  "publishConfig": {
+    "registry": "http://localhost:4873"
   }
 }

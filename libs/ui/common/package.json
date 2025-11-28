@@ -24,5 +24,8 @@
     "./setup-jest": {
       "import": "./src/setup-jest.ts"
     }
+  },
+  "publishConfig": {
+    "registry": "http://localhost:4873"
   }
 }

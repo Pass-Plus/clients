@@ -1,0 +1,246 @@
+{
+  "dry_run": false,
+  "timestamp": "2025-11-28T00:11:45.583032",
+  "stats": {
+    "files_modified": 0,
+    "replacements": 0,
+    "errors": 0,
+    "warnings": 9
+  },
+  "entries": [
+    {
+      "timestamp": "2025-11-28T00:11:45.507621",
+      "level": "INFO",
+      "message": "Starting PassPlus Port Refactoring for clients",
+      "details": {}
+    },
+    {
+      "timestamp": "2025-11-28T00:11:45.507641",
+      "level": "INFO",
+      "message": "Dry run mode: False",
+      "details": {}
+    },
+    {
+      "timestamp": "2025-11-28T00:11:45.515654",
+      "level": "INFO",
+      "message": "Added/updated GitHub remote: git@github.com:Pass-Plus/clients.git",
+      "details": {}
+    },
+    {
+      "timestamp": "2025-11-28T00:11:45.524947",
+      "level": "INFO",
+      "message": "Added/updated GitLab remote: git@gitlab.com:Pass-Plus/clients.git",
+      "details": {}
+    },
+    {
+      "timestamp": "2025-11-28T00:11:45.524985",
+      "level": "INFO",
+      "message": "Preparing workspace...",
+      "details": {}
+    },
+    {
+      "timestamp": "2025-11-28T00:11:45.524990",
+      "level": "INFO",
+      "message": "Fetching from GitHub main branch...",
+      "details": {}
+    },
+    {
+      "timestamp": "2025-11-28T00:11:45.541423",
+      "level": "INFO",
+      "message": "github/main branch not found, continuing with current branch",
+      "details": {}
+    },
+    {
+      "timestamp": "2025-11-28T00:11:45.541460",
+      "level": "INFO",
+      "message": "Creating/checking out port branch: port",
+      "details": {}
+    },
+    {
+      "timestamp": "2025-11-28T00:11:45.582371",
+      "level": "INFO",
+      "message": "Detected repository type: ['clients']",
+      "details": {}
+    },
+    {
+      "timestamp": "2025-11-28T00:11:45.582408",
+      "level": "INFO",
+      "message": "============================================================",
+      "details": {}
+    },
+    {
+      "timestamp": "2025-11-28T00:11:45.582412",
+      "level": "INFO",
+      "message": "Phase 3: Browser Extension",
+      "details": {}
+    },
+    {
+      "timestamp": "2025-11-28T00:11:45.582415",
+      "level": "INFO",
+      "message": "============================================================",
+      "details": {}
+    },
+    {
+      "timestamp": "2025-11-28T00:11:45.582418",
+      "level": "INFO",
+      "message": "3.1 Updating Extension Manifest...",
+      "details": {}
+    },
+    {
+      "timestamp": "2025-11-28T00:11:45.582438",
+      "level": "WARNING",
+      "message": "File not found: clients/apps/browser/src/manifest.json",
+      "details": {}
+    },
+    {
+      "timestamp": "2025-11-28T00:11:45.582452",
+      "level": "WARNING",
+      "message": "File not found: clients/apps/browser/src/manifest.v3.json",
+      "details": {}
+    },
+    {
+      "timestamp": "2025-11-28T00:11:45.582455",
+      "level": "INFO",
+      "message": "3.3 Updating Extension Codebase...",
+      "details": {}
+    },
+    {
+      "timestamp": "2025-11-28T00:11:45.582709",
+      "level": "INFO",
+      "message": "3.4 Updating Shared Libraries...",
+      "details": {}
+    },
+    {
+      "timestamp": "2025-11-28T00:11:45.582728",
+      "level": "WARNING",
+      "message": "File not found: clients/libs/common/src/services/api/api.service.ts",
+      "details": {}
+    },
+    {
+      "timestamp": "2025-11-28T00:11:45.582731",
+      "level": "INFO",
+      "message": "3.5 Updating Package Dependencies...",
+      "details": {}
+    },
+    {
+      "timestamp": "2025-11-28T00:11:45.582742",
+      "level": "WARNING",
+      "message": "File not found: clients/package.json",
+      "details": {}
+    },
+    {
+      "timestamp": "2025-11-28T00:11:45.582749",
+      "level": "INFO",
+      "message": "============================================================",
+      "details": {}
+    },
+    {
+      "timestamp": "2025-11-28T00:11:45.582752",
+      "level": "INFO",
+      "message": "Phase 4: Web Application",
+      "details": {}
+    },
+    {
+      "timestamp": "2025-11-28T00:11:45.582754",
+      "level": "INFO",
+      "message": "============================================================",
+      "details": {}
+    },
+    {
+      "timestamp": "2025-11-28T00:11:45.582756",
+      "level": "INFO",
+      "message": "4.1 Updating Web Configuration...",
+      "details": {}
+    },
+    {
+      "timestamp": "2025-11-28T00:11:45.582767",
+      "level": "WARNING",
+      "message": "File not found: clients/apps/web/config/production.json",
+      "details": {}
+    },
+    {
+      "timestamp": "2025-11-28T00:11:45.582778",
+      "level": "WARNING",
+      "message": "File not found: clients/apps/web/config/development.json",
+      "details": {}
+    },
+    {
+      "timestamp": "2025-11-28T00:11:45.582788",
+      "level": "WARNING",
+      "message": "File not found: clients/apps/web/config/cloud.json",
+      "details": {}
+    },
+    {
+      "timestamp": "2025-11-28T00:11:45.582791",
+      "level": "INFO",
+      "message": "4.2 Updating Angular Application...",
+      "details": {}
+    },
+    {
+      "timestamp": "2025-11-28T00:11:45.582895",
+      "level": "INFO",
+      "message": "============================================================",
+      "details": {}
+    },
+    {
+      "timestamp": "2025-11-28T00:11:45.582899",
+      "level": "INFO",
+      "message": "Phase 5: Desktop Application",
+      "details": {}
+    },
+    {
+      "timestamp": "2025-11-28T00:11:45.582902",
+      "level": "INFO",
+      "message": "============================================================",
+      "details": {}
+    },
+    {
+      "timestamp": "2025-11-28T00:11:45.582904",
+      "level": "INFO",
+      "message": "5.1 Updating Electron App Metadata...",
+      "details": {}
+    },
+    {
+      "timestamp": "2025-11-28T00:11:45.582914",
+      "level": "WARNING",
+      "message": "File not found: clients/apps/desktop/package.json",
+      "details": {}
+    },
+    {
+      "timestamp": "2025-11-28T00:11:45.582917",
+      "level": "INFO",
+      "message": "5.2 Updating Native Rust Code...",
+      "details": {}
+    },
+    {
+      "timestamp": "2025-11-28T00:11:45.582927",
+      "level": "WARNING",
+      "message": "File not found: clients/apps/desktop/desktop_native/Cargo.toml",
+      "details": {}
+    },
+    {
+      "timestamp": "2025-11-28T00:11:45.582990",
+      "level": "INFO",
+      "message": "5.5 Updating Desktop Application Code...",
+      "details": {}
+    },
+    {
+      "timestamp": "2025-11-28T00:11:45.583022",
+      "level": "INFO",
+      "message": "============================================================",
+      "details": {}
+    },
+    {
+      "timestamp": "2025-11-28T00:11:45.583027",
+      "level": "INFO",
+      "message": "Refactoring completed successfully (Phases: Browser Extension, Web Application, Desktop Application)",
+      "details": {}
+    },
+    {
+      "timestamp": "2025-11-28T00:11:45.583030",
+      "level": "INFO",
+      "message": "============================================================",
+      "details": {}
+    }
+  ]
+}

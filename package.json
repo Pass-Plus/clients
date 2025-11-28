@@ -231,5 +231,8 @@
   "engines": {
     "node": "~22",
     "npm": "~10"
+  },
+  "publishConfig": {
+    "registry": "http://localhost:4873"
   }
 }

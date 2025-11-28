@@ -13,5 +13,8 @@
   },
   "dependencies": {
     "@bitwarden/desktop-napi": "file:../desktop_native/napi"
+  },
+  "publishConfig": {
+    "registry": "http://localhost:4873"
   }
 }

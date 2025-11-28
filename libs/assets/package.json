@@ -11,5 +11,8 @@
   "scripts": {
     "test": "jest"
   },
-  "sideEffects": false
+  "sideEffects": false,
+  "publishConfig": {
+    "registry": "http://localhost:4873"
+  }
 }

@@ -14,5 +14,8 @@
     "build-storybook": "npm run docs:json && build-storybook",
     "chromatic": "chromatic --exit-zero-on-changes"
   },
-  "private": true
+  "private": true,
+  "publishConfig": {
+    "registry": "http://localhost:4873"
+  }
 }

@@ -25,6 +25,9 @@ anyhow = "=1.0.94"
 arboard = { version = "=3.6.0", default-features = false }
 ashpd = "=0.11.0"
 base64 = "=0.22.1"
+# FOR OFFLINE BUILD: Update path to point to local fork
+# Clone bitwarden/bitwarden-russh to ../../../../bitwarden-russh (or update path below)
+# Example: bitwarden-russh = { path = "../../../../bitwarden-russh" }
 bitwarden-russh = { git = "https://github.com/bitwarden/bitwarden-russh.git", rev = "a641316227227f8777fdf56ac9fa2d6b5f7fe662" }
 byteorder = "=1.5.0"
 bytes = "=1.10.1"

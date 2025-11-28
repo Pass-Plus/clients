@@ -17,5 +17,8 @@
     "build": "npm run clean && tsc",
     "build:watch": "npm run clean && tsc -watch",
     "test": "jest"
+  },
+  "publishConfig": {
+    "registry": "http://localhost:4873"
   }
 }
