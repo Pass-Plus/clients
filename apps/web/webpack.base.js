@@ -228,6 +228,17 @@ module.exports.buildConfig = function buildConfig(params) {
   let certSuffix = fs.existsSync(path.resolve(__dirname, "dev-server.local.pem"))
     ? ".local"
     : ".shared";
+  const certPath = path.resolve(__dirname, "dev-server" + certSuffix + ".pem");
+
+  // Verify certificate exists
+  if (NODE_ENV === "development" && !fs.existsSync(certPath)) {
+    console.error(
+      `\n❌ SSL certificate not found: ${certPath}\n` +
+        `Please run: cd ${__dirname} && ./generate-dev-cert.sh\n`,
+    );
+    process.exit(1);
+  }
+
   const devServer =
     NODE_ENV !== "development"
       ? {}
@@ -235,8 +246,8 @@ module.exports.buildConfig = function buildConfig(params) {
           server: {
             type: "https",
             options: {
-              key: fs.readFileSync(path.resolve(__dirname, "dev-server" + certSuffix + ".pem")),
-              cert: fs.readFileSync(path.resolve(__dirname, "dev-server" + certSuffix + ".pem")),
+              key: fs.readFileSync(certPath),
+              cert: fs.readFileSync(certPath),
             },
           },
           // host: '192.168.1.9',
@@ -277,13 +288,17 @@ module.exports.buildConfig = function buildConfig(params) {
               secure: false,
               changeOrigin: true,
             },
-            {
-              context: ["/key-connector"],
-              target: envConfig.dev?.proxyKeyConnector,
-              pathRewrite: { "^/key-connector": "" },
-              secure: false,
-              changeOrigin: true,
-            },
+            ...(envConfig.dev?.proxyKeyConnector
+              ? [
+                  {
+                    context: ["/key-connector"],
+                    target: envConfig.dev.proxyKeyConnector,
+                    pathRewrite: { "^/key-connector": "" },
+                    secure: false,
+                    changeOrigin: true,
+                  },
+                ]
+              : []),
           ],
           headers: (req) => {
             if (!req.originalUrl.includes("connector.html")) {
